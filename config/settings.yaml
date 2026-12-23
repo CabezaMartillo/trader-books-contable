@@ -1,0 +1,11 @@
+entity: single-member LLC
+tax_classification: disregarded_entity
+currency: USD
+offline_first: true
+ledgers:
+  llc: data/ledgers/llc.beancount
+  personal: data/ledgers/personal.beancount
+receipts:
+  inbox: data/receipts/inbox
+  approved: data/receipts/approved
+  rejected: data/receipts/rejected

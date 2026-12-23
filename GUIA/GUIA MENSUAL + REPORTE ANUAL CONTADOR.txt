@@ -1,0 +1,27 @@
+
+## Cada mes
+
+1. Copia el PDF de AMP a `data\broker\amp\monthly`.
+2. Copia el PDF de Chase a `data\bank\chase\monthly`.
+3. Haz doble clic en `actualizar.bat`.
+4. Verifica que los cuatro chequeos digan `OK` y compara los dos saldos con los PDFs.
+
+
+Deja los nombres tal como los descargas.
+
+
+
+## Cuando el contador lo pida
+
+Con el entorno activo, escribe el año deseado a exportar completo:
+
+python scripts\paquete_contador.py 2027
+
+
+
+## Si no pasa algo de lo anterior
+
+- Si un chequeo sale `REVISAR` o aparece un `!`, no generes el paquete todavía. 
+Pégame la salida y lo corregimos.
+- Si el nombre de un PDF es distinto al de siempre, el paquete no lo copiará aunque el ledger sí lo cuente.
+ Se corrige renombrando el archivo con el año al inicio.

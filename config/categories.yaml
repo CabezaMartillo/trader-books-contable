@@ -1,0 +1,11 @@
+categorias:
+  Expenses:Business:Fines: multas, tickets de estacionamiento, violaciones de transito
+  Expenses:Business:Meals: restaurantes, supermercado, cafe
+  Expenses:Business:Transport: gasolina, peajes, parqueo, uber, metro
+  Expenses:Business:Software: suscripciones, apps, hosting, licencias
+  Expenses:Business:Office: papeleria, equipo, muebles, suministros
+  Expenses:Business:Other: todo lo que no encaje en las anteriores
+reglas:
+  Expenses:Business:Fines: [no standing, parking violation, notice of violation, violation]
+  Expenses:Business:Software: [subscription, suscripcion, openai, github, aws, google cloud]
+  Expenses:Business:Transport: [uber, lyft, mta, e-zpass, toll, shell, exxon]

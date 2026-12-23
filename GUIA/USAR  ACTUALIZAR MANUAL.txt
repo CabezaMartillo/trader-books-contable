@@ -1,0 +1,37 @@
+Con los PDFs de diciembre ya pegados, el 1 de enero son cuatro pasos y el orden no cambia.
+
+## Pasos en orden
+
+1. Abre PowerShell y entra al proyecto:
+
+   cd RUTA\A\trader-books-contable
+   .\.venv\Scripts\Activate.ps1
+
+2. Ejecuta el script, que hace todo lo demás:
+   ```powershell
+   .\scripts\actualizar.ps1
+   ```
+3. Abre Fava, si no está abierto, y recarga con F5:
+   ```powershell
+   fava data\ledgers\llc.beancount
+   ```
+   Luego entra a `http://127.0.0.1:5000`.
+4. Revisa el resultado.
+
+## Qué debes ver al terminar
+
+| Revisar | Esperado |
+|---|---|
+| AMP | El PDF nuevo aparece como importado, y los anteriores como `YA REGISTRADO` |
+| Continuidad AMP | Una línea más con `OK` |
+| Chase | El estado nuevo dice `cuadra` |
+| Los cuatro chequeos | `OK` |
+| Saldo de Chase y de AMP | Igual al saldo final de cada PDF de diciembre |
+
+El estado de Chase tendrá un saldo inicial igual al final de noviembre, 3,072.99. Si no coincide, falta o sobra un PDF intermedio.
+
+## Cuando termines el año
+
+El mismo ledger sigue en 2027, y no hay que crear uno nuevo. Para dar los números de 2026 al contador, en Fava pon el filtro Time en 2026 y mira Income Statement y Balance Sheet.
+
+Si algún chequeo sale `REVISAR` o un movimiento queda marcado con `!`, pégame la salida completa del script y lo corregimos antes de dar nada por cerrado.
